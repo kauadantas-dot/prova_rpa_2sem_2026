@@ -1,0 +1,23 @@
+# Python e ambientes locais
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Variaveis sensiveis e credenciais
+.env
+credentials.json
+token.json
+
+# Persistencia de execucao e arquivos de log
+estado/
+saida/logs/
+*.log
+*.log.*
+
+# Ferramentas de desenvolvimento e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
